@@ -5,16 +5,16 @@ window.addEventListener("scroll", function () {
     });
 
     const PRODUCTS = [
-  {id:1,name:'Trà Ô Long Hương Mật',price:120000,rating:4.6,type:'oolong',caffeine:'Trung bình',aroma:'Mật ong, hoa nhài',benefits:['Tăng tỉnh táo','Giảm stress'],image:'https://images.unsplash.com/photo-1511920170033-f839a4f8f3a7?auto=format&fit=crop&w=800&q=80'},
-  {id:2,name:'Trà Xanh Nhật Bản',price:95000,rating:4.7,type:'green',caffeine:'Thấp',aroma:'Cỏ non, Umami',benefits:['Chống oxi hóa','Tốt cho da'],image:'https://images.unsplash.com/photo-1532634896-26909d0d6a24?auto=format&fit=crop&w=800&q=80'},
-  {id:3,name:'Trà Đen Ceylon',price:88000,rating:4.3,type:'black',caffeine:'Cao',aroma:'Hương gỗ, mật',benefits:['Tăng năng lượng','Hương đậm'],image:'https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=800&q=80'},
-  {id:4,name:'Trà Thảo Mộc Hoa Hồng',price:75000,rating:4.2,type:'herbal',caffeine:'Không',aroma:'Hoa hồng',benefits:['Thư giãn','Ngủ ngon'],image:'https://images.unsplash.com/photo-1505575935428-6b8f1e8a7a1f?auto=format&fit=crop&w=800&q=80'},
-  {id:5,name:'Trà Earl Grey',price:90000,rating:4.5,type:'black',caffeine:'Cao',aroma:'Hương cam bergamot',benefits:['Tăng tỉnh táo','Hương thơm độc đáo'],image:'https://images.unsplash.com/photo-1556912173-2054f36d7921?auto=format&fit=crop&w=800&q=80'},
-  {id:6,name:'Trà Oolong Hoa Nhài',price:125000,rating:4.7,type:'oolong',caffeine:'Trung bình',aroma:'Hoa nhài tươi',benefits:['Thư giãn','Giảm mệt mỏi'],image:'https://images.unsplash.com/photo-152882587115-3581a5387919?auto=format&fit=crop&w=800&q=80'},
-  {id:7,name:'Trà Thảo Mộc Bạc Hà',price:80000,rating:4.4,type:'herbal',caffeine:'Không',aroma:'Bạc hà tươi mát',benefits:['Hỗ trợ tiêu hóa','Thư giãn'],image:'https://images.unsplash.com/photo-1598866546456-12a28d8c1fdf?auto=format&fit=crop&w=800&q=80'},
-  {id:8,name:'Trà Xanh Matcha Latte',price:130000,rating:4.9,type:'green',caffeine:'Thấp',aroma:'Vị matcha đậm',benefits:['Chống oxi hóa','Tăng năng lượng'],image:'https://images.unsplash.com/photo-1590080879475-1fa6e3f11a16?auto=format&fit=crop&w=800&q=80'},
-  {id:9,name:'Trà Hoa Cúc',price:70000,rating:4.3,type:'herbal',caffeine:'Không',aroma:'Hoa cúc vàng',benefits:['Giảm căng thẳng','Hỗ trợ ngủ ngon'],image:'https://images.unsplash.com/photo-509042239860-f550ce710b93?auto=format&fit=crop&w=800&q=80'},
-  {id:10,name:'Trà Sen Tây Hồ',price:135000,rating:4.8,type:'green',caffeine:'Thấp',aroma:'Hương sen dịu nhẹ',benefits:['Thư giãn','Giảm căng thẳng'],image:'https://images.unsplash.com/photo-1522199778981-0c88b34345bb?auto=format&fit=crop&w=800&q=80'}
+  {id:1,name:'Trà Ô Long Hương Mật',price:120000,rating:4.6,type:'oolong',caffeine:'Trung bình',aroma:'Mật ong, hoa nhài',benefits:['Tăng tỉnh táo','Giảm stress'],image:'../img/traolonghuongmat.jpg'},
+  {id:2,name:'Trà Xanh Nhật Bản',price:95000,rating:4.7,type:'green',caffeine:'Thấp',aroma:'Cỏ non, Umami',benefits:['Chống oxi hóa','Tốt cho da'],image:'../img/traxanhnhatban.jpg'},
+  {id:3,name:'Trà Đen Ceylon',price:88000,rating:4.3,type:'black',caffeine:'Cao',aroma:'Hương gỗ, mật',benefits:['Tăng năng lượng','Hương đậm'],image:'../img/tra-den.jpeg'},
+  {id:4,name:'Trà Thảo Mộc Hoa Hồng',price:75000,rating:4.2,type:'herbal',caffeine:'Không',aroma:'Hoa hồng',benefits:['Thư giãn','Ngủ ngon'],image:'../img/trathaomochoahong.png'},
+  {id:5,name:'Trà Earl Grey',price:90000,rating:4.5,type:'black',caffeine:'Cao',aroma:'Hương cam bergamot',benefits:['Tăng tỉnh táo','Hương thơm độc đáo'],image:'../img/anhtraearlgrey.png'},
+  {id:6,name:'Trà Oolong Hoa Nhài',price:125000,rating:4.7,type:'oolong',caffeine:'Trung bình',aroma:'Hoa nhài tươi',benefits:['Thư giãn','Giảm mệt mỏi'],image:'../img/traolonghoanhai.jpg'},
+  {id:7,name:'Trà Thảo Mộc Bạc Hà',price:80000,rating:4.4,type:'herbal',caffeine:'Không',aroma:'Bạc hà tươi mát',benefits:['Hỗ trợ tiêu hóa','Thư giãn'],image:'../img/trathaomocbacha.jpg'},
+  {id:8,name:'Trà Xanh Matcha Latte',price:130000,rating:4.9,type:'green',caffeine:'Thấp',aroma:'Vị matcha đậm',benefits:['Chống oxi hóa','Tăng năng lượng'],image:'../img/anhmatchalatte.jpg'},
+  {id:9,name:'Trà Hoa Cúc',price:70000,rating:4.3,type:'herbal',caffeine:'Không',aroma:'Hoa cúc vàng',benefits:['Giảm căng thẳng','Hỗ trợ ngủ ngon'],image:'../img/trahoacuc.png'},
+  {id:10,name:'Trà Sen Tây Hồ',price:135000,rating:4.8,type:'green',caffeine:'Thấp',aroma:'Hương sen dịu nhẹ',benefits:['Thư giãn','Giảm căng thẳng'],image:'../img/trasentayho.png'}
 ];
 
 
