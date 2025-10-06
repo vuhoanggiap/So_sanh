@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>So sánh trà — CHAAI Style</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Roboto:wght@400;500;700&family=Alex+Brush&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="../css/ss.css">
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="main-header">
+    <nav class="navbar">
+      <ul class="nav-left">
+        <li><a href="#" class="active">Home</a></li>
+        <li><a href="#">Pages</a></li>
+        <li><a href="#">Shop</a></li>
+        <li><a href="#">Blog</a></li>
+      </ul>
+      <div class="logo">
+        <h1>CHAAI <span>tea house</span></h1>
+      </div>
+      <div class="nav-right">
+        <a href="#" class="cart"><i class="bi bi-bag"></i> <span>(0)</span></a>
+        <a href="#" class="reservation">Reservation →</a>
+      </div>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero d-flex align-items-center">
+    <div class="container">
+      <h1>So sánh & chọn loại trà phù hợp — nhanh, trực quan</h1>
+      <p>Lọc theo loại, hương vị, mức caffeine. Chọn tối đa 3 sản phẩm và so sánh chi tiết từng tiêu chí.</p>
+    </div>
+  </section>
+
+  <!-- MAIN -->
+  <main class="container">
+    <div class="row gy-4">
+      <section class="col-lg-8" id="catalog">
+        <div class="d-flex justify-content-between align-items-center mb-3">
+          <h4 style="font-family:'Cormorant Garamond',serif;color:var(--olive)">Danh sách sản phẩm</h4>
+          <div class="text-muted small">Hiển thị <span id="productCount">0</span> sản phẩm</div>
+        </div>
+        <div class="row g-4 product-grid" id="productGrid"></div>
+      </section>
+
+      <aside class="col-lg-4">
+        <div class="compare-panel">
+          <h5 class="mb-2" style="font-family:'Cormorant Garamond',serif;color:var(--olive)">Bảng so sánh</h5>
+          <div id="compareList" class="compare-chips"></div>
+
+          <div class="d-grid mb-2">
+            <button id="openCompare" class="btn-square primary" disabled><i class="fa fa-table me-2"></i> So sánh</button>
+          </div>
+          <div class="d-grid">
+            <button id="clearCompare" class="btn-square"><i class="fa fa-trash me-2"></i> Xoá tất cả</button>
+          </div>
+        </div>
+      </aside>
+    </div>
+
+    <div class="compare-card card mt-5 p-4" id="compareCard">
+      <h5 class="mb-3" style="font-family:'Cormorant Garamond',serif;color:var(--olive)">So sánh chi tiết</h5>
+      <div class="table-responsive">
+        <table class="table table-bordered align-middle" id="comparisonTable"></table>
+      </div>
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-col">
+        <h2 class="footer-logo">CHAAI <span>tea house</span></h2>
+        <p>Savor the finest aromas of organic tea. Crafted with love and tradition, for moments of peace and joy.</p>
+      </div>
+      <div class="footer-col">
+        <h3>Quick Links</h3>
+        <ul>
+          <li><a href="#">Home</a></li>
+          <li><a href="#">Shop</a></li>
+          <li><a href="#">Blog</a></li>
+          <li><a href="#">Reservation</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h3>Contact</h3>
+        <ul class="contact-list">
+          <li><i class="bi bi-geo-alt-fill"></i> 123 Green Tea Street, Hanoi</li>
+          <li><i class="bi bi-telephone-fill"></i> +84 123 456 789</li>
+          <li><i class="bi bi-envelope-fill"></i> hello@chaai.com</li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h3>Follow Us</h3>
+        <div class="social-links">
+          <a href="#"><i class="bi bi-facebook"></i></a>
+          <a href="#"><i class="bi bi-instagram"></i></a>
+          <a href="#"><i class="bi bi-twitter"></i></a>
+          <a href="#"><i class="bi bi-youtube"></i></a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2025 CHAAI Tea House. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <!-- JS -->
+  <script type="text/javascript" src="../js/ss.js">
+    
+  </script>
+</body>
+</html>
